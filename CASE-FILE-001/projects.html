@@ -1,0 +1,134 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CASE FILE 001 — Evidence Archive</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <header class="site-header">
+    <a class="brand" href="index.html">CF<span>//</span>001</a>
+
+    <nav class="site-nav" aria-label="Primary">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="projects.html" aria-current="page">Projects</a>
+    </nav>
+  </header>
+
+  <main class="page-shell projects-page">
+
+    <p class="file-label">CASE FILE 001 / RECORDS</p>
+
+    <h1>Evidence Archive</h1>
+
+    <p class="projects-intro">
+      A collection of technical experiments, creative work,
+      and projects documenting the investigation into my abilities.
+      Examine each project to recover its evidence.
+    </p>
+
+    <!-- INVESTIGATION PROGRESS -->
+    <div class="investigation-progress">
+      <div class="progress-heading">
+        <span>PROJECT EVIDENCE</span>
+        <span id="project-evidence-count">0 / 3 RECOVERED</span>
+      </div>
+
+      <div class="progress-track">
+        <div id="project-progress-bar"></div>
+      </div>
+    </div>
+
+    <div class="archive-status">
+      <span>ARCHIVE STATUS: ACTIVE</span>
+      <span>3 RECORDS FOUND</span>
+    </div>
+
+    <section class="project-grid">
+
+      <!-- PROJECT 01 -->
+      <article class="project-card" data-project="breadboard">
+        <div class="project-visual">
+          <span class="project-number">01</span>
+          <img src="images/projects/logic.jpeg" alt="Breadboard logic gates electronics project">
+        </div>
+
+        <div class="project-content">
+          <p class="project-category">ELECTRONICS PROJECT</p>
+          <h2>Breadboard Logic Gates</h2>
+          <p>A practical electronics project involving the construction of logic gates using a breadboard. The project provided hands-on experience with electronic components and digital logic.</p>
+          <div class="project-tags">
+            <span>Electronics</span><span>Digital Logic</span><span>Breadboard</span>
+          </div>
+          <p class="project-status">RECORD 001 / DOCUMENTED</p>
+        </div>
+      </article>
+
+      <!-- PROJECT 02 -->
+      <article class="project-card" data-project="hour-of-code">
+        <div class="project-visual">
+          <span class="project-number">02</span>
+          <img src="images/projects/hour.jpeg" alt="Hour of Code activity">
+        </div>
+
+        <div class="project-content">
+          <p class="project-category">CODING ACTIVITY</p>
+          <h2>Hour of Code</h2>
+          <p>A coding activity completed as part of my learning experience. It introduced programming concepts and encouraged logical thinking and problem-solving.</p>
+          <div class="project-tags">
+            <span>Programming</span><span>Problem Solving</span><span>Hour of Code</span>
+          </div>
+          <p class="project-status">RECORD 002 / DOCUMENTED</p>
+        </div>
+      </article>
+
+      <!-- PROJECT 03 -->
+      <article class="project-card" data-project="lego-ev3">
+        <div class="project-visual">
+          <span class="project-number">03</span>
+          <img src="images/projects/lego.jpeg" alt="LEGO Mindstorms EV3 robotics project">
+        </div>
+
+        <div class="project-content">
+          <p class="project-category">ROBOTICS PROJECT</p>
+          <h2>LEGO Mindstorms EV3</h2>
+          <p>A robotics project using LEGO Mindstorms Education EV3 and MakeCode. The robot used two motors and one sensor to follow a line and complete a route involving a 90-degree turn.</p>
+          <div class="project-tags">
+            <span>LEGO EV3</span><span>MakeCode</span><span>Robotics</span>
+          </div>
+          <p class="project-status">RECORD 003 / DOCUMENTED</p>
+        </div>
+      </article>
+
+    </section>
+
+    <!-- PROJECT INVESTIGATION PANEL -->
+    <section class="evidence-detail" id="project-detail" hidden aria-live="polite">
+      <p class="file-label" id="project-detail-number">PROJECT RECORD</p>
+      <h2 id="project-detail-title">Project Title</h2>
+      <p id="project-detail-description">Project information will appear here.</p>
+      <button class="button" id="close-project" type="button">
+        CLOSE RECORD
+      </button>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>CASE FILE 001 — END OF ARCHIVE</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/projects.js"></script>
+<audio id="investigation-music" loop>
+    <source src="audio/investigation.mp3" type="audio/mpeg">
+</audio>
+
+<script src="js/page-music.js"></script>
+</body>
+</html>

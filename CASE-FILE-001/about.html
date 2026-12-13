@@ -1,0 +1,120 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CASE FILE 001 — Subject Profile</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <a class="brand" href="index.html">CF<span>//</span>001</a>
+    <nav class="site-nav" aria-label="Primary">
+      <a href="index.html">Home</a>
+      <a href="about.html" aria-current="page">About</a>
+      <a href="projects.html">Projects</a>
+    </nav>
+  </header>
+
+  <main class="page-shell evidence-page">
+
+    <p class="file-label">CONFIDENTIAL // PERSONNEL DOSSIER</p>
+    <h1>Subject Profile</h1>
+    <p class="intro">CLASSIFIED PERSONNEL RECORD // SUBJECT 001</p>
+
+    <section class="profile-header">
+      <div class="subject-photo">
+        <img src="images/profile/zain.jpg" alt="Portrait of Zain">
+      </div>
+
+      <div class="profile-summary">
+        <p class="file-label">SUBJECT IDENTIFIED</p>
+        <h2>ZAIN</h2>
+        <p>International Student // ADA University</p>
+        <p>Electrical and Electronics Engineering</p>
+        <span class="profile-status">STATUS: ACTIVE</span>
+      </div>
+    </section>
+
+    <p class="intro">
+      Five classified records have been recovered from the subject's personal file.
+      Select each record to uncover more information about the individual.
+    </p>
+
+    <div class="investigation-progress">
+      <div class="progress-heading">
+        <span>INVESTIGATION PROGRESS</span>
+        <span id="evidence-count">0 / 5 DISCOVERED</span>
+      </div>
+      <div class="progress-track">
+        <div id="evidence-progress-bar"></div>
+      </div>
+    </div>
+
+    <section class="evidence-board" aria-label="Subject evidence records">
+
+      <button class="evidence-card" data-evidence="identity" type="button">
+        <span class="evidence-number">EVIDENCE 001</span>
+        <span class="evidence-title">About Me</span>
+        <span class="evidence-description">The identity behind the investigation.</span>
+        <span class="evidence-open">OPEN RECORD +</span>
+      </button>
+
+      <button class="evidence-card" data-evidence="background" type="button">
+        <span class="evidence-number">EVIDENCE 002</span>
+        <span class="evidence-title">Background</span>
+        <span class="evidence-description">Education, nationality and experiences.</span>
+        <span class="evidence-open">OPEN RECORD +</span>
+      </button>
+
+      <button class="evidence-card" data-evidence="skills" type="button">
+        <span class="evidence-number">EVIDENCE 003</span>
+        <span class="evidence-title">Skills</span>
+        <span class="evidence-description">Technical abilities and personal strengths.</span>
+        <span class="evidence-open">OPEN RECORD +</span>
+      </button>
+
+      <button class="evidence-card" data-evidence="interests" type="button">
+        <span class="evidence-number">EVIDENCE 004</span>
+        <span class="evidence-title">Interests</span>
+        <span class="evidence-description">The activities and ideas that drive the subject.</span>
+        <span class="evidence-open">OPEN RECORD +</span>
+      </button>
+
+      <button class="evidence-card" data-evidence="future" type="button">
+        <span class="evidence-number">EVIDENCE 005</span>
+        <span class="evidence-title">Future Plans</span>
+        <span class="evidence-description">Ambitions and long-term objectives.</span>
+        <span class="evidence-open">OPEN RECORD +</span>
+      </button>
+
+    </section>
+
+    <section class="evidence-detail" id="evidence-detail" hidden aria-live="polite">
+      <p class="file-label" id="detail-number">EVIDENCE RECORD</p>
+      <h2 id="detail-title">Record Title</h2>
+      <p id="detail-description">Record information will appear here.</p>
+      <button class="button" id="close-evidence" type="button">
+        CLOSE RECORD
+      </button>
+    </section>
+
+    <p class="dossier-note">END OF AVAILABLE RECORDS // CASE FILE 001</p>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>CASE FILE 001 // PERSONNEL ARCHIVE</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/about.js"></script>
+<audio id="investigation-music" loop>
+    <source src="audio/investigation.mp3" type="audio/mpeg">
+</audio>
+
+<script src="js/page-music.js"></script>
+</body>
+</html>

@@ -1,0 +1,632 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CASE FILE 001 — Investigation</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- AUDIO -->
+  <audio id="radio-audio" src="audio/radio-static.mp3" preload="auto"></audio>
+  <audio id="ambience-audio" src="audio/ambient-music.mp3" loop preload="auto"></audio>
+
+  <!-- HEADPHONE RECOMMENDATION -->
+  <section id="headphone-screen" class="headphone-screen">
+    <div class="headphone-content">
+      <div class="headphone-icon">♫</div>
+      <p class="headphone-label">CASE FILE 001 // AUDIO NOTICE</p>
+      <h1>HEADPHONES<br>RECOMMENDED.</h1>
+      <p class="headphone-description">
+        This experience contains audio transmissions and ambient sound.
+        For the best experience, turn on your sound and use headphones.
+      </p>
+      <p class="headphone-warning">SOUND IS PART OF THE INVESTIGATION.</p>
+
+      <button id="continue-entry" type="button">ENTER THE SYSTEM →</button>
+      <button id="mute-entry" type="button">CONTINUE WITHOUT SOUND</button>
+
+      <p class="headphone-footer">UNAUTHORIZED ACCESS WILL BE RECORDED</p>
+    </div>
+  </section>
+
+  <!-- DETECTIVE LAPTOP DESKTOP + SECRET FILE LOGIN -->
+  <section id="terminal" class="terminal detective-desktop" aria-label="Detective laptop" hidden>
+
+    <header class="laptop-topbar">
+      <div class="laptop-brand">
+        <span class="laptop-brand-icon">◈</span>
+        INVESTIGATOR WORKSTATION
+      </div>
+
+      <div class="laptop-top-status">
+        <span class="laptop-online-dot"></span>
+        LOCAL NETWORK ACTIVE
+      </div>
+
+      <div class="laptop-clock">SYSTEM // 001</div>
+    </header>
+
+    <aside class="laptop-sidebar">
+      <p class="laptop-side-heading">FILE DIRECTORY</p>
+      <div class="laptop-side-item selected">▣ &nbsp; Desktop</div>
+      <div class="laptop-side-item">▤ &nbsp; Active Cases</div>
+      <div class="laptop-side-item">▧ &nbsp; Evidence</div>
+      <div class="laptop-side-item">▤ &nbsp; Archives</div>
+      <div class="laptop-side-item">▧ &nbsp; Surveillance</div>
+      <div class="laptop-side-item">▤ &nbsp; Recovered Files</div>
+
+      <div class="laptop-sidebar-bottom">
+        <p>USER: INVESTIGATOR</p>
+        <p>ACCESS: RESTRICTED</p>
+        <p>NETWORK: SECURE</p>
+        <p>DEVICE: LAPTOP-001</p>
+      </div>
+    </aside>
+
+    <main class="laptop-workspace">
+
+      <div class="laptop-workspace-heading">
+        <span>DESKTOP / RECOVERED FILES</span>
+        <span>5 ITEMS FOUND</span>
+      </div>
+
+      <div class="laptop-file-icons">
+        <div class="laptop-file"><span>▤</span><small>CASE_014</small></div>
+        <div class="laptop-file"><span>▤</span><small>CASE_027</small></div>
+        <div class="laptop-file"><span>▧</span><small>EVIDENCE_LOG</small></div>
+        <div class="laptop-file"><span>▤</span><small>ARCHIVE_OLD</small></div>
+        <div class="laptop-file restricted-file"><span>▣</span><small>FILE_001</small></div>
+      </div>
+
+      <section class="laptop-window laptop-window-log">
+        <div class="laptop-window-title">
+          <span>▣ &nbsp; RECENT INVESTIGATION LOG</span>
+          <span>— &nbsp; □ &nbsp; ×</span>
+        </div>
+        <div class="laptop-window-body">
+          <p>[SYSTEM] Investigation database loaded.</p>
+          <p>[SYSTEM] Previous records recovered.</p>
+          <p>[SYSTEM] Checking archived files...</p>
+          <p>[WARNING] Unknown file detected.</p>
+          <p class="laptop-red-text">[ALERT] FILE 001 ACCESS RESTRICTED.</p>
+          <p>[SYSTEM] Awaiting authorization...</p>
+        </div>
+      </section>
+
+      <section class="laptop-window laptop-window-cases">
+        <div class="laptop-window-title">
+          <span>▤ &nbsp; CASE OVERVIEW</span>
+          <span>— &nbsp; □ &nbsp; ×</span>
+        </div>
+        <div class="laptop-window-body">
+          <p class="laptop-window-label">OPEN INVESTIGATIONS</p>
+          <div class="laptop-case-row"><span>CASE 014</span><span>ARCHIVED</span></div>
+          <div class="laptop-case-row"><span>CASE 027</span><span>UNDER REVIEW</span></div>
+          <div class="laptop-case-row"><span>CASE 001</span><span class="laptop-red-text">RESTRICTED</span></div>
+        </div>
+      </section>
+
+      <section class="laptop-window laptop-window-network">
+        <div class="laptop-window-title">
+          <span>⌁ &nbsp; NETWORK MONITOR</span>
+          <span>— &nbsp; □ &nbsp; ×</span>
+        </div>
+        <div class="laptop-window-body">
+          <p>CONNECTION STATUS: ACTIVE</p>
+          <p>ENCRYPTION: ENABLED</p>
+          <p>REMOTE ACCESS: UNKNOWN</p>
+          <p class="laptop-red-text">UNIDENTIFIED FILE REQUEST</p>
+          <div class="laptop-network-lines">
+            <span></span><span></span><span></span>
+            <span></span><span></span><span></span>
+            <span></span><span></span><span></span>
+          </div>
+        </div>
+      </section>
+
+      <div class="secret-file-overlay">
+
+        <div id="case-notification" class="case-notification">
+          <div class="notification-top">
+            <span>⚠ CLASSIFIED NOTIFICATION</span>
+            <span class="notification-urgent">URGENT</span>
+          </div>
+          <div class="notification-icon">▣</div>
+          <p class="notification-label">HIGH PRIORITY INVESTIGATION</p>
+          <h2>CASE FILE 001</h2>
+          <p class="notification-description">
+            A restricted investigation file has been recovered.
+            Your attention is required immediately.
+          </p>
+          <div class="notification-warning">
+            RESTRICTED ACCESS // AUTHORIZATION REQUIRED
+          </div>
+          <button id="open-case-file" type="button">OPEN CASE FILE →</button>
+        </div>
+
+        <button id="skip-intro" class="skip-intro" type="button">SKIP INTRO</button>
+
+        <div class="terminal-frame secret-file-window" id="secret-terminal" hidden>
+          <div class="secret-window-bar">
+            <span>◈ &nbsp; SECURE FILE ACCESS</span>
+            <span class="secret-window-controls">— &nbsp; □ &nbsp; ×</span>
+          </div>
+
+          <div class="secret-window-content">
+            <p class="terminal-kicker">CLASSIFIED ARCHIVE // FILE 001</p>
+
+            <div class="secret-file-heading">
+              <span class="secret-file-symbol">▣</span>
+              <div>
+                <p class="secret-file-overline">RECOVERED FILE / UNKNOWN SOURCE</p>
+                <h2>RESTRICTED<br>ARCHIVE.</h2>
+              </div>
+            </div>
+
+            <div class="secret-file-alert">
+              <span class="laptop-online-dot"></span>
+              IDENTITY VERIFICATION REQUIRED
+            </div>
+
+            <div id="terminal-log" class="terminal-log" aria-live="polite"></div>
+
+            <form id="name-form" class="access-form" hidden>
+              <label for="visitor-name">INVESTIGATOR NAME</label>
+              <p class="access-hint">Identify yourself to request access.</p>
+              <div class="access-row">
+                <input id="visitor-name" name="visitor-name" type="text"
+                  autocomplete="name" maxlength="40"
+                  placeholder="Enter your name" required>
+                <button type="submit">CONTINUE</button>
+              </div>
+              <p id="name-feedback" class="access-feedback" role="status"></p>
+            </form>
+
+            <form id="access-form" class="access-form" hidden>
+              <label for="access-code">SECURITY CLEARANCE</label>
+              <p class="access-hint">Enter the case number to unlock the archive.</p>
+              <div class="access-row">
+                <input id="access-code" name="access-code" type="text"
+                  inputmode="numeric" autocomplete="off" maxlength="12"
+                  placeholder="Enter clearance code" required>
+                <button type="submit">UNLOCK</button>
+              </div>
+              <p id="access-feedback" class="access-feedback" role="status"></p>
+            </form>
+
+            <div class="secret-window-footer">
+              <span>ENCRYPTED SESSION</span>
+              <span>LEVEL 001</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="laptop-taskbar">
+      <span>◈ &nbsp; INVESTIGATOR WORKSTATION</span>
+      <span>FILE SYSTEM &nbsp; | &nbsp; SECURITY ACTIVE</span>
+      <span>LOCAL SESSION 001</span>
+    </footer>
+  </section>
+
+  <!-- DISAPPEARANCE STORY -->
+  <section id="story-screen" class="story-screen" hidden>
+    <div class="story-container">
+      <p class="story-label">INCOMING TRANSMISSION // PRIORITY ALERT</p>
+      <div class="story-warning">
+        <span class="warning-dot"></span>
+        EMERGENCY REPORT INTERCEPTED
+      </div>
+      <p class="story-case-number">CASE FILE 001 / INCIDENT REPORT</p>
+      <h1>SUBJECT<br><span>MISSING.</span></h1>
+      <p class="story-description">
+        An emergency transmission has been recovered from an unknown source.
+        The subject's whereabouts are currently unknown.
+      </p>
+
+      <div class="story-details">
+        <div><span>SUBJECT</span><strong>ZAIN</strong></div>
+        <div><span>STATUS</span><strong class="missing-status">MISSING</strong></div>
+        <div><span>LAST KNOWN LOCATION</span><strong>REDACTED</strong></div>
+        <div><span>INVESTIGATION STATUS</span><strong>AWAITING INVESTIGATOR</strong></div>
+      </div>
+
+      <p class="story-message">
+        Someone has taken the subject. Your task is to investigate the
+        recovered records, uncover the clues and find out what happened.
+      </p>
+
+      <div class="story-actions">
+        <button id="start-investigation" type="button">START INVESTIGATION →</button>
+        <button id="skip-game" type="button">SKIP GAME — VIEW PORTFOLIO</button>
+      </div>
+
+      <p class="story-footer">
+        FICTIONAL STORY // CASE FILE 001 // ALL RECORDS CLASSIFIED
+      </p>
+    </div>
+  </section>
+
+<!-- HOW TO PLAY SCREEN -->
+<section id="how-to-play-screen" class="story-screen" hidden>
+  <div class="story-container">
+    <p class="story-label">CASE FILE 001 // INVESTIGATION PROTOCOL</p>
+
+    <div class="story-warning">
+      <span class="warning-dot"></span>
+      INVESTIGATOR BRIEFING
+    </div>
+
+    <p class="story-case-number">BEFORE YOU BEGIN / READ CAREFULLY</p>
+
+    <h1>HOW TO<br><span>PLAY.</span></h1>
+
+    <p class="story-description">
+      Your investigation starts here. Four clues have been hidden
+      throughout the case file. Recover them to uncover the truth
+      behind the disappearance.
+    </p>
+
+    <div class="story-details">
+      <div>
+        <span>OBJECTIVE 01</span>
+        <strong>INVESTIGATE FOUR CLUES</strong>
+      </div>
+      <div>
+        <span>OBJECTIVE 02</span>
+        <strong>OPEN EACH EVIDENCE FILE</strong>
+      </div>
+      <div>
+        <span>OBJECTIVE 03</span>
+        <strong>RECOVER ALL FOUR RECORDS</strong>
+      </div>
+      <div>
+        <span>FINAL OBJECTIVE</span>
+        <strong>UNCOVER THE TRUTH</strong>
+      </div>
+    </div>
+
+    <p class="story-message">
+      Click each investigation objective to examine its evidence.
+      Read the recovered information carefully. Your progress will
+      be saved as you complete the investigation.
+    </p>
+
+    <div class="story-actions">
+      <button id="begin-case" type="button">
+        BEGIN INVESTIGATION →
+      </button>
+      <button id="back-to-story" type="button">
+        BACK
+      </button>
+    </div>
+
+    <p class="story-footer">
+      CASE FILE 001 // YOUR INVESTIGATION STARTS NOW
+    </p>
+  </div>
+</section>
+
+  <!-- INVESTIGATION GAME SCREEN -->
+  <section id="investigation-game" class="investigation-game" hidden>
+    <header class="game-header">
+      <div>
+        <span>CLASSIFIED DATABASE</span>
+        <h2>CASE FILE 001</h2>
+      </div>
+      <button id="game-exit" type="button">EXIT INVESTIGATION</button>
+    </header>
+
+    <main class="game-content">
+      <p class="game-kicker">ACTIVE INVESTIGATION // 001</p>
+      <h1>THE UNKNOWN INDIVIDUAL</h1>
+      <p class="game-intro">
+        The subject has disappeared. Your task is to investigate the
+        available evidence, identify inconsistencies, and uncover what happened.
+      </p>
+
+      <div class="game-status">
+        <div>
+          <span>CLUES RECOVERED</span>
+          <strong id="game-clue-count">0 / 4</strong>
+        </div>
+        <div>
+          <span>MISSION STATUS</span>
+          <strong id="game-status">IN PROGRESS</strong>
+        </div>
+      </div>
+
+      <div class="game-progress">
+        <div id="game-progress-bar"></div>
+      </div>
+
+      <h3>INVESTIGATION OBJECTIVES</h3>
+
+      <div class="game-clues">
+        <button class="game-clue" data-clue="1" type="button">
+          <span>01</span>
+          <strong>LAST KNOWN LOCATION</strong>
+          <small>Investigate the disappearance site.</small>
+        </button>
+        <button class="game-clue" data-clue="2" type="button">
+          <span>02</span>
+          <strong>RECOVERED MESSAGE</strong>
+          <small>Examine the final communication.</small>
+        </button>
+        <button class="game-clue" data-clue="3" type="button">
+          <span>03</span>
+          <strong>UNKNOWN CONTACT</strong>
+          <small>Identify the person connected to the case.</small>
+        </button>
+        <button class="game-clue" data-clue="4" type="button">
+          <span>04</span>
+          <strong>FINAL REPORT</strong>
+          <small>Review the recovered evidence.</small>
+        </button>
+      </div>
+
+      <div id="game-clue-detail" class="game-clue-detail" hidden>
+        <p id="game-clue-label"></p>
+        <h3 id="game-clue-title"></h3>
+        <p id="game-clue-description"></p>
+        <button id="game-close-clue" type="button">CLOSE FILE</button>
+      </div>
+
+      <div id="game-completion" class="game-completion" hidden>
+        <p class="game-kicker">FINAL TRANSMISSION // FILE DECLASSIFIED</p>
+        <h2>CASE CLOSED.</h2>
+        <p>All four objectives have been recovered. The investigation has revealed the truth: the unknown individual was never missing. The clues lead to the subject's personal archive.</p>
+        <p>Every record tells a part of the story. The final step is to explore the investigator's profile and discover the person behind CASE FILE 001.</p>
+        <button id="game-view-portfolio" type="button">
+          VIEW INVESTIGATOR PROFILE →
+        </button>
+      </div>
+    </main>
+  </section>
+
+  <!-- HOMEPAGE / INVESTIGATION DASHBOARD -->
+  <div id="homepage" class="homepage" hidden>
+    <header class="site-header">
+      <a class="brand" href="index.html">CF<span>//</span>001</a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="index.html" aria-current="page">Dashboard</a>
+        <a href="about.html">Evidence</a>
+        <a href="projects.html">Projects</a>
+        <button id="replay-intro" class="quiet-link" type="button">Replay intro</button>
+      </nav>
+    </header>
+
+    <main class="investigation-dashboard">
+      <div class="dashboard-topline">
+        <p>INVESTIGATION DIVISION / PERSONNEL ARCHIVE</p>
+        <p><span class="status-indicator"></span> CONNECTION ACTIVE</p>
+      </div>
+
+      <section class="case-heading">
+        <div>
+          <p class="file-label">CLASSIFIED PERSONNEL RECORD / 001</p>
+          <h1>THE UNKNOWN<br>INDIVIDUAL<span>.</span></h1>
+          <p class="case-subtitle">An investigation into the person behind the file.</p>
+        </div>
+        <div class="case-stamp">
+          <span>CASE STATUS</span>
+          <strong>OPEN</strong>
+          <small>FILE NO. 001</small>
+        </div>
+      </section>
+
+      <section class="dashboard-grid">
+
+        <!-- CASE BRIEFING -->
+        <article class="dashboard-panel briefing-panel">
+          <div class="panel-heading">
+            <span>01 / CASE BRIEFING</span>
+            <span>PERSONAL FILE</span>
+          </div>
+
+          <div class="briefing-content">
+            <p class="briefing-tag">SUBJECT IDENTIFIED</p>
+
+            <!-- SUBJECT PORTRAIT -->
+            <div class="home-profile-photo">
+              <img src="images/profile/zain.jpg" alt="Portrait of Zain">
+              <span class="photo-caption">SUBJECT 001 // IDENTIFIED</span>
+            </div>
+
+            <h2>ZAIN</h2>
+            <p id="visitor-greeting" class="subject-name">Welcome, Investigator.</p>
+            <div class="briefing-divider"></div>
+            <p class="briefing-text">
+              Every individual has a story. This file contains a collection
+              of personal records, academic work, technical projects and
+              discoveries waiting to be explored.
+            </p>
+            <p class="briefing-warning">
+              PERSONAL INTRODUCTION — AWAITING FINAL RECORD
+            </p>
+            <a class="dashboard-button" href="about.html">
+              OPEN SUBJECT PROFILE <span>↗</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- INVESTIGATION MISSION CONTROL -->
+        <section class="dashboard-panel mission-control-panel">
+          <div class="panel-heading">
+            <span>02 / ACTIVE INVESTIGATION</span>
+            <span class="mission-alert">PRIORITY: HIGH</span>
+          </div>
+
+          <div class="mission-header">
+            <div>
+              <p class="briefing-tag">INCOMING TRANSMISSION</p>
+              <h2>Find the missing subject.</h2>
+              <p>
+                Eight evidence records have been scattered across the archive.
+                Recover every record to unlock the final file.
+              </p>
+            </div>
+            <span class="mission-symbol">◈</span>
+          </div>
+
+          <div class="mission-progress">
+            <div class="mission-progress-heading">
+              <span>RECOVERY PROGRESS</span>
+              <strong id="home-evidence-count">0 / 8 RECOVERED</strong>
+            </div>
+            <div class="mission-progress-track">
+              <div id="home-progress-bar"></div>
+            </div>
+          </div>
+
+          <div class="mission-list">
+            <a href="about.html" class="mission-card">
+              <span class="mission-number">MISSION 001</span>
+              <span class="mission-icon">◈</span>
+              <strong>SUBJECT PROFILE</strong>
+              <small>Recover five personal records</small>
+              <span id="mission-about-progress">0 / 5 RECOVERED</span>
+              <span class="mission-access">OPEN MISSION ↗</span>
+            </a>
+
+            <a href="projects.html" class="mission-card">
+              <span class="mission-number">MISSION 002</span>
+              <span class="mission-icon">▤</span>
+              <strong>PROJECT ARCHIVE</strong>
+              <small>Recover three technical records</small>
+              <span id="mission-project-progress">0 / 3 RECOVERED</span>
+              <span class="mission-access">OPEN MISSION ↗</span>
+            </a>
+
+            <div class="mission-card final-mission-card">
+              <span class="mission-number">MISSION 003</span>
+              <span class="mission-icon">▣</span>
+              <strong>THE FINAL FILE</strong>
+              <small id="final-file-status">Recover all eight records to unlock.</small>
+              <span class="mission-locked" id="final-file-lock">▣ LOCKED</span>
+              <button id="open-final-file" type="button">ACCESS RESTRICTED</button>
+            </div>
+          </div>
+
+          <div class="mission-transmission">
+            <span class="transmission-indicator"></span>
+            <p>
+              UNKNOWN SOURCE:
+              <strong>"You're getting closer. But you don't know the whole story yet."</strong>
+            </p>
+          </div>
+
+          <div id="final-file-content" class="final-file-content" hidden>
+            <p class="briefing-tag">CLASSIFIED // FINAL TRANSMISSION</p>
+            <h2>THE SUBJECT WAS NEVER LOST.</h2>
+            <p>
+              The records were not scattered by accident. Each file was left
+              behind deliberately, waiting for someone to follow the trail.
+            </p>
+            <p>
+              The subject was not asking to be found. The subject was asking
+              to be understood.
+            </p>
+            <p class="briefing-warning">CASE FILE 001 — INVESTIGATION COMPLETE.</p>
+          </div>
+        </section>
+
+        <!-- FILE INFORMATION -->
+        <aside class="dashboard-panel status-panel">
+          <div class="panel-heading">
+            <span>03 / FILE INFORMATION</span>
+            <span>RECORD 001</span>
+          </div>
+
+          <div class="file-information">
+            <div><span>SUBJECT</span><strong>Zain</strong></div>
+            <div><span>INSTITUTION</span><strong>ADA University</strong></div>
+            <div><span>PROGRAM</span><strong>BSEEE</strong></div>
+            <div><span>RECORD STATUS</span><strong class="record-pending">IN PROGRESS</strong></div>
+          </div>
+
+          <div class="panel-footer">
+            <span>LAST UPDATED</span>
+            <span>DECEMBER 2026</span>
+          </div>
+        </aside>
+
+        <!-- RECOVERED RECORDS -->
+        <section class="dashboard-panel archive-panel">
+          <div class="panel-heading">
+            <span>04 / RECOVERED RECORDS</span>
+            <span>ARCHIVE ACCESS</span>
+          </div>
+
+          <div class="archive-intro">
+            <h2>Investigation Archive</h2>
+            <p>Choose a record to continue your investigation.</p>
+          </div>
+
+          <div class="archive-grid">
+            <a href="about.html" class="archive-card">
+              <span class="archive-number">REC. 001</span>
+              <span class="archive-icon">◈</span>
+              <strong>SUBJECT PROFILE</strong>
+              <small>Identity / Background / Skills</small>
+              <span class="archive-open">ACCESS RECORD ↗</span>
+            </a>
+
+            <a href="projects.html" class="archive-card">
+              <span class="archive-number">REC. 002</span>
+              <span class="archive-icon">▤</span>
+              <strong>PROJECT FILES</strong>
+              <small>Technical work / Experiments</small>
+              <span class="archive-open">ACCESS RECORD ↗</span>
+            </a>
+
+            <a href="about.html" class="archive-card">
+              <span class="archive-number">REC. 003</span>
+              <span class="archive-icon">⌁</span>
+              <strong>PERSONAL RECORDS</strong>
+              <small>Interests / Future plans</small>
+              <span class="archive-open">ACCESS RECORD ↗</span>
+            </a>
+          </div>
+        </section>
+
+        <!-- ACTIVITY LOG -->
+        <aside class="dashboard-panel activity-panel">
+          <div class="panel-heading">
+            <span>05 / ACTIVITY LOG</span>
+            <span>LIVE FEED</span>
+          </div>
+
+          <div class="activity-entry">
+            <span class="activity-dot"></span>
+            <div><strong>CASE FILE CREATED</strong><small>Initial investigation opened.</small></div>
+          </div>
+          <div class="activity-entry">
+            <span class="activity-dot"></span>
+            <div><strong>PROJECT RECORDS FOUND</strong><small>Three project files identified.</small></div>
+          </div>
+          <div class="activity-entry">
+            <span class="activity-dot pending"></span>
+            <div><strong>MORE DATA REQUIRED</strong><small>Additional subject information pending.</small></div>
+          </div>
+        </aside>
+
+      </section>
+
+      <footer class="dashboard-footer">
+        <span>CASE FILE 001 // THE UNKNOWN INDIVIDUAL</span>
+        <span>UNAUTHORIZED DISTRIBUTION PROHIBITED</span>
+        <a href="projects.html">EXPLORE ARCHIVE ↗</a>
+      </footer>
+    </main>
+  </div>
+
+  <script src="js/main.js"></script>
+  <script src="js/home.js"></script>
+
+</body>
+</html>
